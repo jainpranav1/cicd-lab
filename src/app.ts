@@ -1,20 +1,20 @@
-import express from 'express';
+import express from "express";
 
 const app = express();
 
-app.get('/', (_request, response) => {
-  const version = process.env.APP_VERSION ?? 'development';
+app.get("/", (_request, response) => {
+  const version = process.env.APP_VERSION ?? "development";
 
-  response.type('html').send(`
-    <h1>CI/CD Lab</h1>
+  response.type("html").send(`
+    <h1>Pranav's CI/CD Lab</h1>
     <p>The application is running.</p>
     <p>Version ${version}</p>
   `);
 });
 
-app.get('/api/health', (_request, response) => {
+app.get("/api/health", (_request, response) => {
   response.json({
-    status: 'ok',
+    status: "ok",
   });
 });
 

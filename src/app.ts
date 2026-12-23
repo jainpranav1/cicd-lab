@@ -9,6 +9,7 @@ app.get("/", (_request, response) => {
     <h1>Mandeep's CI/CD Lab</h1>
     <p>The application is running.</p>
     <p>Version ${version}</p>
+    <p>Verified by Github Actions. Deployed on Render.</p>
   `);
 });
 

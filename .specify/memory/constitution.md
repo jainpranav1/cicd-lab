@@ -1,50 +1,68 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+Version change: unversioned scaffold → 1.0.0
+Modified principles: unfilled scaffold → Causal Concepts Drive Gameplay; Audience-Appropriate Learning; Responsive Play; Major-Feature Testing; Simple, Readable Implementation
+Added sections: Learning and Product Constraints; Development Workflow and Quality Gates
+Removed sections: none
+-->
+
+# Causal Inference Game Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Causal Concepts Drive Gameplay
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+Gameplay MUST teach causal inference, including the back-door criterion and do-calculus,
+through meaningful player decisions. Rules and feedback MUST represent causal reasoning
+accurately, including the distinction between observation and intervention. Fun mechanics
+MUST reinforce rather than distort the concepts.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### II. Audience-Appropriate Learning
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+The game MUST assume basic probability knowledge, not prior expertise in causal inference.
+New causal concepts and terminology MUST be introduced in context and explained sufficiently
+for the player to use them. This keeps the game approachable without sacrificing accuracy.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### III. Responsive Play
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+The complete core game experience MUST be playable on both computer and phone screens.
+Layouts, text, and controls MUST adapt to each screen size so that no core action depends on
+a desktop-only interaction.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### IV. Major-Feature Testing
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+Tests MUST cover major features and critical player-facing behavior, especially where changes
+could break core gameplay or learning outcomes. Tests are not required for every individual
+function; test scope MUST remain focused on meaningful behavior and regressions.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### V. Simple, Readable Implementation
+
+Code MUST favor clear, direct solutions that a human maintainer can understand and update.
+Abstractions and dependencies MUST be introduced only when they materially improve the
+design. This reduces the cost and risk of evolving the game.
+
+## Learning and Product Constraints
+
+The product is an educational game about causal inference. It MUST make core causal concepts
+learnable through play, with examples and explanations suitable for a player who understands
+basic probability. The game MUST support play on computer and phone screens; neither form
+factor may be treated as an optional afterthought.
+
+## Development Workflow and Quality Gates
+
+Changes to major gameplay features MUST include focused tests for the affected player-facing
+behavior. Changes affecting layout or interaction MUST be checked at computer and phone
+screen sizes. Reviews MUST verify that educational explanations remain causally accurate,
+the core experience remains playable on both screen sizes, and the implementation remains
+clear enough to maintain.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution governs product and development decisions. Amendments MUST be reviewed,
+documented in this file, and reflected in its version and last-amended date. Versioning
+follows Semantic Versioning: MAJOR for incompatible changes to principles, MINOR for new or
+materially expanded principles or sections, and PATCH for clarifications that do not change
+requirements. Every change review MUST assess compliance with the principles and quality
+gates above; any intentional exception MUST be documented and justified in the change review.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-12-26 | **Last Amended**: 2026-12-26

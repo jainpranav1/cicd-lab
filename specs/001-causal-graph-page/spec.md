@@ -1,6 +1,6 @@
 # Feature Specification: Causal Graph Explanation Page
 
-**Feature Branch**: `feature/addInitialPage`
+**Feature Branch**: `001-causal-graph-page`
 
 **Created**: 2026-12-26
 
@@ -8,7 +8,7 @@
 
 **Input**: User requested a static causal graph page and specified the graph X→A, A→Y, B→X, C→B, C→Y. The content below the graph is limited to a general mathematical back-door adjustment rule, its English explanation, and a prompt to find an adjustment set for X and Y; it must not reveal a valid set.
 
-## User Scenarios & Testing *(mandatory)*
+## User Scenarios & Testing _(mandatory)_
 
 ### User Story 1 - Understand a Back-Door Adjustment (Priority: P1)
 
@@ -32,7 +32,7 @@ A learner opens the page, reviews a causal graph and the general back-door adjus
 - At narrow screen widths, all five node labels, arrows, and the mathematical rule remain legible without requiring horizontal scrolling.
 - If the graph cannot be rendered visually, the causal relationships and labels remain available in an accessible textual description.
 
-## Requirements *(mandatory)*
+## Requirements _(mandatory)_
 
 ### Functional Requirements
 
@@ -57,7 +57,7 @@ A learner opens the page, reviews a causal graph and the general back-door adjus
 - **Candidate adjustment set (S)**: A general set of variables evaluated against the back-door criterion; the page asks the learner to find a valid set but does not provide or check one.
 - **Back-door adjustment rule**: The general criterion and probability expression for identifying a valid adjustment set and estimating an interventional distribution.
 
-## Success Criteria *(mandatory)*
+## Success Criteria _(mandatory)_
 
 ### Measurable Outcomes
 

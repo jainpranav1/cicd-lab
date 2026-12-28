@@ -14,8 +14,9 @@ npm test
 ```
 
 The suite retains the existing health-endpoint test and adds exactly one feature-specific
-test. The new test verifies that the Cytoscape graph contains exactly the five specified
-nodes and five directed edges. No other automated tests are added for this feature.
+test. The new test verifies that the graph input passed to Cytoscape contains exactly the
+five specified nodes and five directed edges; it does not test browser rendering. No other
+automated tests are added for this feature. Verify actual rendering manually below.
 
 ## Run the website
 

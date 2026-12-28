@@ -3,6 +3,7 @@
 ## Route
 
 - `GET /` serves the causal graph page as HTML.
+- The page's Cytoscape container has the ID `causal-graph`; the browser initializer targets it using `#causal-graph`.
 - The page loads its stylesheet, plain JavaScript, shared graph data, and Cytoscape.js
   from same-origin static asset paths.
 - No new JSON endpoint or external service is introduced.

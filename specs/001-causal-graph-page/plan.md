@@ -18,7 +18,7 @@ feature-specific automated test for the graph's nodes and directed edges.
 
 **Storage**: N/A; the graph and page copy are static
 
-**Testing**: Existing Node.js built-in test runner; add one feature test that instantiates the shared graph elements in Cytoscape headless mode and verifies the specified nodes and directed edges
+**Testing**: Existing Node.js built-in test runner; add one feature test that passes the shared graph elements into Cytoscape headless mode and verifies the specified node IDs and directed source-target pairs; browser rendering is manually checked
 
 **Target Platform**: Desktop and mobile browsers served by the existing Express application
 

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Review the back-door adjustment rule and a causal graph problem."
+    />
+    <title>Back-Door Adjustment</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <h1>Back-door adjustment</h1>
+      <figure class="graph">
+        <div
+          id="causal-graph"
+          role="img"
+          aria-describedby="graph-description"
+        ></div>
+        <p id="graph-description" class="sr-only">
+          Directed causal graph with nodes X, A, Y, B, and C, and arrows X to
+          A, A to Y, B to X, C to B, and C to Y.
+        </p>
+      </figure>
+
+      <ol class="learning-items">
+        <li>
+          <p>
+            For a valid adjustment set S,
+            <span class="equation"
+              >P(Y | do(X=x)) = ∫ P(Y | X=x, S=s) dP(s).</span
+            >
+            S contains no descendants of X and blocks every path from X to Y
+            whose first edge points into X.
+          </p>
+        </li>
+        <li>
+          <p>
+            To estimate the effect of setting X to x on Y, adjust for a set S
+            that includes no descendants of X and blocks every path from X to Y
+            that begins with an arrow into X; average outcomes across S using
+            its natural distribution.
+          </p>
+        </li>
+        <li>
+          <p>
+            Find an adjustment set for estimating the causal effect of
+            intervening on X on Y in the graph above.
+          </p>
+        </li>
+      </ol>
+    </main>
+    <script src="/vendor/cytoscape/cytoscape.min.js"></script>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

@@ -1,17 +1,18 @@
 import express from "express";
+import { fileURLToPath } from "node:url";
 
 const app = express();
+const publicDirectory = fileURLToPath(new URL("../public/", import.meta.url));
+const cytoscapeDirectory = fileURLToPath(
+  new URL("../node_modules/cytoscape/dist/", import.meta.url),
+);
 
 app.get("/", (_request, response) => {
-  const version = process.env.APP_VERSION ?? "development";
-
-  response.type("html").send(`
-    <h1>Kush's CI/CD Lab</h1>
-    <p>The application is running.</p>
-    <p>Version ${version}</p>
-    <p>Verified by Github Actions. Deployed on Render.</p>
-  `);
+  response.sendFile(fileURLToPath(new URL("../public/index.html", import.meta.url)));
 });
+
+app.use("/vendor/cytoscape", express.static(cytoscapeDirectory));
+app.use(express.static(publicDirectory));
 
 app.get("/api/health", (_request, response) => {
   response.json({
